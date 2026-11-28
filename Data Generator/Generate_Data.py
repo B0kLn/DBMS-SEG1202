@@ -2,7 +2,8 @@ import random
 from datetime import datetime, timedelta
 from pymongo import MongoClient
 
-products = MongoClient("mongodb://localhost:27017")["shop"]["products_500000"]
+products_col = [10000,100000,500000]
+col_seeds = [42,43,12]
 
 CATEGORIES = ["tops", "bottoms", "shoes", "accessories", "outerwear"]
 BRANDS = [f"Brand{i}" for i in range(1, 51)]          # 50 brands
@@ -26,6 +27,8 @@ def generate_products(n, seed=12):
         })
     return docs
 
-products.delete_many({})                  # start clean
-products.insert_many(generate_products(500000))
-print(products.count_documents({}))       # should print 500000
+for i in range(0,3):
+    products = MongoClient("mongodb://localhost:27017")["shop"]["products_" + str(products_col[i])]
+    products.delete_many({})                  # start clean
+    products.insert_many(generate_products(products_col[i], col_seeds[i]))
+    print(products.count_documents({}))   
