@@ -1,0 +1,61 @@
+collection,config,op,description,median_ms,avg_ms,stdev_ms,docs_per_run,per_doc_us,throughput_docs_s
+products_10000,no_index,W1,insert_one x200,82.945,85.46,5.506,200,414.727,2411.2
+products_10000,no_index,W2,insert_many (5000 docs),37.835,99.016,134.878,5000,7.567,132154.2
+products_10000,no_index,W3,update_one x200 by _id,63.102,63.953,3.716,200,315.511,3169.5
+products_10000,no_index,W4,update_many by brand,39.024,39.117,0.773,811.2,48.106,20787.3
+products_10000,no_index,W5,delete_one x200 by _id,56.903,60.637,8.566,200,284.514,3514.8
+products_10000,single_field,W1,insert_one x200,63.648,63.851,1.516,200,318.24,3142.3
+products_10000,single_field,W2,insert_many (5000 docs),75.074,90.823,29.123,5000,15.015,66601.1
+products_10000,single_field,W3,update_one x200 by _id,66.887,66.488,0.963,200,334.436,2990.1
+products_10000,single_field,W4,update_many by brand,27.809,27.841,1.339,811.2,34.281,29170.3
+products_10000,single_field,W5,delete_one x200 by _id,61.282,63.53,4.345,200,306.408,3263.6
+products_10000,compound_esr,W1,insert_one x200,59.991,62.25,4.14,200,299.954,3333.8
+products_10000,compound_esr,W2,insert_many (5000 docs),83.5,83.73,3.5,5000,16.7,59880.1
+products_10000,compound_esr,W3,update_one x200 by _id,71.041,70.179,2.716,200,355.205,2815.3
+products_10000,compound_esr,W4,update_many by brand,39.494,39.51,1.701,811.2,48.686,20539.7
+products_10000,compound_esr,W5,delete_one x200 by _id,61.673,64.284,7.57,200,308.364,3242.9
+products_10000,workload_aware,W1,insert_one x200,61.843,61.139,3.444,200,309.216,3234.0
+products_10000,workload_aware,W2,insert_many (5000 docs),58.261,65.605,17.182,5000,11.652,85820.3
+products_10000,workload_aware,W3,update_one x200 by _id,74.461,74.008,7.581,200,372.305,2686.0
+products_10000,workload_aware,W4,update_many by brand,29.258,29.187,1.314,811.2,36.067,27725.9
+products_10000,workload_aware,W5,delete_one x200 by _id,67.007,64.41,4.731,200,335.033,2984.8
+products_100000,no_index,W1,insert_one x200,58.894,58.081,3.148,200,294.47,3395.9
+products_100000,no_index,W2,insert_many (5000 docs),35.524,38.48,7.123,5000,7.105,140749.1
+products_100000,no_index,W3,update_one x200 by _id,62.768,63.91,3.025,200,313.839,3186.4
+products_100000,no_index,W4,update_many by brand,120.672,120.831,1.618,2601.6,46.384,21559.3
+products_100000,no_index,W5,delete_one x200 by _id,59.616,59.916,2.353,200,298.081,3354.8
+products_100000,single_field,W1,insert_one x200,72.093,71.572,5.949,200,360.466,2774.2
+products_100000,single_field,W2,insert_many (5000 docs),76.783,76.301,1.011,5000,15.357,65118.9
+products_100000,single_field,W3,update_one x200 by _id,71.053,72.459,8.505,200,355.267,2814.8
+products_100000,single_field,W4,update_many by brand,83.608,84.713,2.045,2601.6,32.137,31116.6
+products_100000,single_field,W5,delete_one x200 by _id,65.995,67.118,7.35,200,329.974,3030.5
+products_100000,compound_esr,W1,insert_one x200,61.806,67.211,9.024,200,309.032,3235.9
+products_100000,compound_esr,W2,insert_many (5000 docs),87.748,94.336,14.557,5000,17.55,56981.5
+products_100000,compound_esr,W3,update_one x200 by _id,86.776,86.902,0.741,200,433.882,2304.8
+products_100000,compound_esr,W4,update_many by brand,123.955,125.552,3.275,2601.6,47.646,20988.3
+products_100000,compound_esr,W5,delete_one x200 by _id,62.388,64.725,6.282,200,311.942,3205.7
+products_100000,workload_aware,W1,insert_one x200,60.86,62.125,4.723,200,304.298,3286.2
+products_100000,workload_aware,W2,insert_many (5000 docs),61.943,62.64,2.798,5000,12.389,80718.7
+products_100000,workload_aware,W3,update_one x200 by _id,79.696,79.542,3.166,200,398.479,2509.5
+products_100000,workload_aware,W4,update_many by brand,96.674,96.902,3.177,2601.6,37.16,26911.0
+products_100000,workload_aware,W5,delete_one x200 by _id,63.805,65.077,2.367,200,319.026,3134.5
+products_500000,no_index,W1,insert_one x200,56.618,57.324,1.85,200,283.089,3532.5
+products_500000,no_index,W2,insert_many (5000 docs),35.775,36.3,1.099,5000,7.155,139762.4
+products_500000,no_index,W3,update_one x200 by _id,63.543,63.459,1.305,200,317.716,3147.5
+products_500000,no_index,W4,update_many by brand,494.92,495.561,15.766,10595,46.713,21407.5
+products_500000,no_index,W5,delete_one x200 by _id,61.637,62.124,1.315,200,308.184,3244.8
+products_500000,single_field,W1,insert_one x200,77.461,75.381,8.734,200,387.307,2581.9
+products_500000,single_field,W2,insert_many (5000 docs),79.661,79.492,0.76,5000,15.932,62766.3
+products_500000,single_field,W3,update_one x200 by _id,67.21,72.202,9.152,200,336.052,2975.7
+products_500000,single_field,W4,update_many by brand,387.305,387.791,14.158,10595,36.555,27355.7
+products_500000,single_field,W5,delete_one x200 by _id,79.094,79.21,6.573,200,395.469,2528.6
+products_500000,compound_esr,W1,insert_one x200,86.089,86.396,8.385,200,430.447,2323.2
+products_500000,compound_esr,W2,insert_many (5000 docs),101.965,103.817,3.993,5000,20.393,49036.6
+products_500000,compound_esr,W3,update_one x200 by _id,89.556,90.152,1.223,200,447.779,2233.2
+products_500000,compound_esr,W4,update_many by brand,562.642,560.065,6.902,10595,53.104,18830.8
+products_500000,compound_esr,W5,delete_one x200 by _id,63.174,71.782,12.022,200,315.869,3165.9
+products_500000,workload_aware,W1,insert_one x200,86.388,85.383,4.953,200,431.939,2315.1
+products_500000,workload_aware,W2,insert_many (5000 docs),73.469,77.77,13.314,5000,14.694,68056.2
+products_500000,workload_aware,W3,update_one x200 by _id,73.999,74.874,2.504,200,369.996,2702.7
+products_500000,workload_aware,W4,update_many by brand,429.286,420.406,26.484,10595,40.518,24680.5
+products_500000,workload_aware,W5,delete_one x200 by _id,76.394,77.815,12.659,200,381.972,2618.0
