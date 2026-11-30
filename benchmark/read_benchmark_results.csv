@@ -1,61 +1,61 @@
 collection,config,query,limit,median_ms,avg_ms,stdev_ms,server_ms,returned,docs_examined,keys_examined,plan
-products_10000,no_index,Q1,50,0.477,0.493,0.027,0,50,192,0,LIMIT -> COLLSCAN
-products_10000,no_index,Q2,50,1.357,1.346,0.032,1,50,2389,0,LIMIT -> COLLSCAN
-products_10000,no_index,Q3,50,0.742,0.745,0.082,0,50,553,0,LIMIT -> COLLSCAN
-products_10000,no_index,Q4,50,0.937,0.944,0.044,0,50,1307,0,LIMIT -> COLLSCAN
-products_10000,no_index,Q5,50,4.55,4.572,0.115,5,50,10000,0,SORT -> COLLSCAN
-products_10000,single_field,Q1,50,0.488,0.5,0.036,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,single_field,Q2,50,0.488,0.487,0.01,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,single_field,Q3,50,0.514,0.524,0.038,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,single_field,Q4,50,0.889,0.988,0.223,0,50,252,252,LIMIT -> FETCH -> IXSCAN
-products_10000,single_field,Q5,50,1.999,2.73,1.764,5,50,1180,1180,LIMIT -> FETCH -> IXSCAN
-products_10000,compound_esr,Q1,50,0.536,0.569,0.091,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,compound_esr,Q2,50,0.524,0.522,0.021,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,compound_esr,Q3,50,0.511,0.521,0.022,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,compound_esr,Q4,50,0.613,0.666,0.149,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,compound_esr,Q5,50,0.6,0.725,0.274,0,50,50,54,LIMIT -> FETCH -> IXSCAN
-products_10000,workload_aware,Q1,50,0.503,0.505,0.018,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,workload_aware,Q2,50,0.521,0.53,0.041,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_10000,workload_aware,Q3,50,0.651,0.664,0.024,0,50,553,0,LIMIT -> COLLSCAN
-products_10000,workload_aware,Q4,50,0.545,0.55,0.015,0,50,50,54,LIMIT -> FETCH -> IXSCAN
-products_10000,workload_aware,Q5,50,0.559,0.569,0.044,0,50,50,54,LIMIT -> FETCH -> IXSCAN
-products_100000,no_index,Q1,50,0.504,0.51,0.034,0,50,169,0,LIMIT -> COLLSCAN
-products_100000,no_index,Q2,50,1.616,1.621,0.018,1,50,3042,0,LIMIT -> COLLSCAN
-products_100000,no_index,Q3,50,0.671,0.702,0.052,0,50,541,0,LIMIT -> COLLSCAN
-products_100000,no_index,Q4,50,0.943,0.945,0.093,0,50,1014,0,LIMIT -> COLLSCAN
-products_100000,no_index,Q5,50,40.373,45.722,9.91,53,50,100000,0,SORT -> COLLSCAN
-products_100000,single_field,Q1,50,0.514,0.508,0.021,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,single_field,Q2,50,0.513,0.515,0.017,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,single_field,Q3,50,0.526,0.529,0.021,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,single_field,Q4,50,0.746,0.869,0.267,1,50,207,207,LIMIT -> FETCH -> IXSCAN
-products_100000,single_field,Q5,50,2.389,3.366,2.236,6,50,1381,1381,LIMIT -> FETCH -> IXSCAN
-products_100000,compound_esr,Q1,50,0.617,0.655,0.157,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,compound_esr,Q2,50,0.536,0.529,0.017,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,compound_esr,Q3,50,0.611,0.61,0.021,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,compound_esr,Q4,50,0.636,0.74,0.191,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,compound_esr,Q5,50,0.633,0.774,0.217,0,50,50,51,LIMIT -> FETCH -> IXSCAN
-products_100000,workload_aware,Q1,50,0.514,0.528,0.052,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,workload_aware,Q2,50,0.513,0.515,0.033,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_100000,workload_aware,Q3,50,0.67,0.681,0.058,0,50,541,0,LIMIT -> COLLSCAN
-products_100000,workload_aware,Q4,50,0.564,0.572,0.022,0,50,50,51,LIMIT -> FETCH -> IXSCAN
-products_100000,workload_aware,Q5,50,0.588,0.589,0.017,0,50,50,51,LIMIT -> FETCH -> IXSCAN
-products_500000,no_index,Q1,50,0.559,0.547,0.036,0,50,255,0,LIMIT -> COLLSCAN
-products_500000,no_index,Q2,50,1.242,1.268,0.067,1,50,2213,0,LIMIT -> COLLSCAN
-products_500000,no_index,Q3,50,0.614,0.625,0.028,0,50,402,0,LIMIT -> COLLSCAN
-products_500000,no_index,Q4,50,0.927,0.945,0.046,0,50,1291,0,LIMIT -> COLLSCAN
-products_500000,no_index,Q5,50,194.795,196.019,3.993,262,50,500000,0,SORT -> COLLSCAN
-products_500000,single_field,Q1,50,0.501,0.5,0.034,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,single_field,Q2,50,0.47,0.479,0.016,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,single_field,Q3,50,0.518,0.522,0.013,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,single_field,Q4,50,0.966,1.06,0.277,1,50,218,218,LIMIT -> FETCH -> IXSCAN
-products_500000,single_field,Q5,50,2.615,3.889,2.941,8,50,1371,1371,LIMIT -> FETCH -> IXSCAN
-products_500000,compound_esr,Q1,50,0.586,0.627,0.103,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,compound_esr,Q2,50,0.523,0.526,0.014,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,compound_esr,Q3,50,0.664,0.643,0.055,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,compound_esr,Q4,50,0.752,0.748,0.119,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,compound_esr,Q5,50,0.707,0.796,0.251,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,workload_aware,Q1,50,0.646,0.651,0.036,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,workload_aware,Q2,50,0.641,0.643,0.034,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,workload_aware,Q3,50,0.724,0.726,0.035,0,50,402,0,LIMIT -> COLLSCAN
-products_500000,workload_aware,Q4,50,0.66,0.657,0.025,0,50,50,50,LIMIT -> FETCH -> IXSCAN
-products_500000,workload_aware,Q5,50,0.666,0.673,0.024,0,50,50,50,LIMIT -> FETCH -> IXSCAN
+products_10000,no_index,Q1,50,0.496,0.498,0.025,0,0,0,0,LIMIT -> COLLSCAN
+products_10000,no_index,Q2,50,0.633,0.658,0.179,0,0,0,0,LIMIT -> COLLSCAN
+products_10000,no_index,Q3,50,0.479,0.484,0.011,0,0,0,0,LIMIT -> COLLSCAN
+products_10000,no_index,Q4,50,0.54,0.622,0.179,0,0,0,0,LIMIT -> COLLSCAN
+products_10000,no_index,Q5,50,0.805,0.775,0.101,0,0,0,0,SORT -> COLLSCAN
+products_10000,single_field,Q1,50,0.5,0.496,0.028,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,single_field,Q2,50,0.494,0.499,0.047,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,single_field,Q3,50,0.979,0.916,0.207,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,single_field,Q4,50,0.46,0.478,0.039,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,single_field,Q5,50,0.476,0.57,0.185,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,compound_esr,Q1,50,0.466,0.479,0.042,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,compound_esr,Q2,50,0.723,0.679,0.108,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,compound_esr,Q3,50,0.483,0.495,0.054,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,compound_esr,Q4,50,0.497,0.505,0.039,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,compound_esr,Q5,50,0.481,0.556,0.154,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,workload_aware,Q1,50,0.542,0.662,0.234,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,workload_aware,Q2,50,0.513,0.527,0.026,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,workload_aware,Q3,50,0.429,0.435,0.016,0,0,0,0,LIMIT -> COLLSCAN
+products_10000,workload_aware,Q4,50,0.552,0.55,0.046,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_10000,workload_aware,Q5,50,0.568,0.68,0.265,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,no_index,Q1,50,0.462,0.468,0.034,0,0,0,0,LIMIT -> COLLSCAN
+products_100000,no_index,Q2,50,0.542,0.551,0.086,0,0,0,0,LIMIT -> COLLSCAN
+products_100000,no_index,Q3,50,0.477,0.476,0.023,0,0,0,0,LIMIT -> COLLSCAN
+products_100000,no_index,Q4,50,0.428,0.441,0.033,0,0,0,0,LIMIT -> COLLSCAN
+products_100000,no_index,Q5,50,0.718,0.73,0.102,0,0,0,0,SORT -> COLLSCAN
+products_100000,single_field,Q1,50,0.564,0.582,0.11,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,single_field,Q2,50,0.521,0.507,0.023,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,single_field,Q3,50,0.65,0.646,0.115,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,single_field,Q4,50,0.669,0.619,0.105,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,single_field,Q5,50,0.476,0.626,0.308,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,compound_esr,Q1,50,0.551,0.585,0.068,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,compound_esr,Q2,50,0.652,0.708,0.219,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,compound_esr,Q3,50,0.574,0.595,0.14,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,compound_esr,Q4,50,0.502,0.523,0.052,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,compound_esr,Q5,50,0.706,0.781,0.198,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,workload_aware,Q1,50,0.646,0.618,0.081,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,workload_aware,Q2,50,0.542,0.54,0.024,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,workload_aware,Q3,50,0.439,0.44,0.015,0,0,0,0,LIMIT -> COLLSCAN
+products_100000,workload_aware,Q4,50,0.696,0.709,0.141,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_100000,workload_aware,Q5,50,0.522,0.641,0.207,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,no_index,Q1,50,0.434,0.446,0.029,0,0,0,0,LIMIT -> COLLSCAN
+products_500000,no_index,Q2,50,0.561,0.584,0.099,0,0,0,0,LIMIT -> COLLSCAN
+products_500000,no_index,Q3,50,0.732,0.687,0.136,0,0,0,0,LIMIT -> COLLSCAN
+products_500000,no_index,Q4,50,0.559,0.563,0.052,0,0,0,0,LIMIT -> COLLSCAN
+products_500000,no_index,Q5,50,0.667,0.817,0.3,0,0,0,0,SORT -> COLLSCAN
+products_500000,single_field,Q1,50,0.934,0.993,0.341,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,single_field,Q2,50,0.742,0.768,0.112,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,single_field,Q3,50,0.732,0.745,0.082,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,single_field,Q4,50,0.903,0.837,0.129,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,single_field,Q5,50,0.653,0.746,0.304,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,compound_esr,Q1,50,0.558,0.603,0.073,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,compound_esr,Q2,50,0.554,0.624,0.19,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,compound_esr,Q3,50,0.523,0.57,0.102,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,compound_esr,Q4,50,0.588,0.622,0.081,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,compound_esr,Q5,50,0.605,0.827,0.459,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,workload_aware,Q1,50,0.525,0.518,0.02,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,workload_aware,Q2,50,0.477,0.575,0.174,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,workload_aware,Q3,50,0.42,0.419,0.007,0,0,0,0,LIMIT -> COLLSCAN
+products_500000,workload_aware,Q4,50,0.666,0.7,0.24,0,0,0,0,LIMIT -> FETCH -> IXSCAN
+products_500000,workload_aware,Q5,50,0.619,0.637,0.097,0,0,0,0,LIMIT -> FETCH -> IXSCAN

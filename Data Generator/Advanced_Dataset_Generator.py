@@ -12,7 +12,7 @@ SIZE = 10_000                    # how many products: 10_000 / 100_000 / 500_000
 SEED = 42                        # keep the same so everyone gets identical data
 URI = "mongodb://localhost:27017"
 DB_NAME = "shop"
-COLLECTION_NAME = "products"
+COLLECTION_NAME = "products_10000"
 # ==================================================================
 
 CATEGORIES = ["tops", "bottoms", "shoes", "accessories", "outerwear"]
